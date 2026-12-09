@@ -61,3 +61,11 @@
 /* Keep both internship logos fully visible in equal-sized wide logo frames */
 .experience-brand .vishwatech-logo,.experience-brand .anudip-logo{width:150px;height:58px;flex:0 0 150px;padding:6px 9px}
 @media(max-width:620px){.experience-brand .vishwatech-logo,.experience-brand .anudip-logo{width:125px;height:50px;flex-basis:125px}}
+
+/* Project identity marks — preserve each supplied logo's full aspect ratio */
+.project-logo-wrap{width:100%;height:112px;display:flex;align-items:center;justify-content:flex-start;margin:14px 0 12px;overflow:hidden}
+.project-logo{display:block;width:112px;height:112px;max-width:100%;object-fit:contain;object-position:left center;border-radius:14px}
+.project-card[data-project="cricapp"] .project-logo{width:92px;height:92px}
+.project-card[data-project="skbh"] .project-logo{width:112px;height:112px}
+.project-card[data-project="scholar"] .project-logo{width:112px;height:112px}
+@media(max-width:620px){.project-logo-wrap{height:94px;margin:10px 0}.project-logo{width:94px;height:94px}}
