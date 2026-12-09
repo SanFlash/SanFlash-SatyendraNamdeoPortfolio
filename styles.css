@@ -17,3 +17,10 @@
 
 /* Experience and education identity marks */
 .experience-brand{display:flex;align-items:center;gap:13px;margin-bottom:12px}.experience-brand>i{width:44px;height:44px;flex:0 0 44px;display:grid;place-items:center;border:1px solid rgba(111,234,255,.25);border-radius:14px;background:linear-gradient(145deg,rgba(111,234,255,.13),rgba(157,140,255,.10));color:var(--cyan);font-size:21px}.experience-brand h3{margin:0!important}.experience-brand small{display:block;margin-top:3px;color:var(--muted);font-size:10px;letter-spacing:.04em}.education-score{font:600 30px 'Space Grotesk';color:var(--text);margin-top:16px}.education-score span{font:500 11px 'DM Sans';color:var(--muted);letter-spacing:.12em;text-transform:uppercase}.education-grid{margin-top:0}
+
+/* Company logos in experience cards */
+.experience-brand .company-logo{width:58px;height:50px;flex:0 0 58px;display:grid;place-items:center;overflow:hidden;border:1px solid rgba(180,215,255,.18);border-radius:13px;background:#fff;padding:5px;}
+.experience-brand .company-logo img{display:block;width:100%;height:100%;object-fit:contain;}
+.experience-brand .trueigtech-logo img{object-fit:contain;}
+.experience-brand .amwebtech-logo img{width:220%;height:220%;max-width:none;max-height:none;object-fit:cover;transform:scale(1.05);transform-origin:31% 44%;}
+@media(max-width:620px){.experience-brand .company-logo{width:52px;height:46px;flex-basis:52px;}}
