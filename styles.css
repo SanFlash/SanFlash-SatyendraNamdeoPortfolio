@@ -24,3 +24,13 @@
 .experience-brand .trueigtech-logo img{object-fit:contain;}
 .experience-brand .amwebtech-logo img{width:220%;height:220%;max-width:none;max-height:none;object-fit:cover;transform:scale(1.05);transform-origin:31% 44%;}
 @media(max-width:620px){.experience-brand .company-logo{width:52px;height:46px;flex-basis:52px;}}
+
+/* Exact company logos: wide wordmarks, fully visible without cropping */
+.experience-brand{align-items:center;gap:12px;min-width:0}
+.experience-brand .company-logo{height:58px;flex:0 0 auto;display:flex;align-items:center;justify-content:center;overflow:hidden;border:1px solid rgba(180,215,255,.18);border-radius:13px;background:#fff;padding:7px 9px;box-shadow:0 5px 18px rgba(0,0,0,.18)}
+.experience-brand .trueigtech-logo{width:150px}
+.experience-brand .amwebtech-logo{width:170px}
+.experience-brand .company-logo img{display:block;width:100%;height:100%;max-width:100%;max-height:100%;object-fit:contain;object-position:center}
+.experience-brand>span:last-child{min-width:0}
+.experience-brand h3{overflow-wrap:anywhere}
+@media(max-width:620px){.experience-brand{gap:9px}.experience-brand .company-logo{height:50px;padding:6px}.experience-brand .trueigtech-logo{width:125px}.experience-brand .amwebtech-logo{width:140px}}
